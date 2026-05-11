@@ -1,5 +1,5 @@
 ---
-author: Shuhei Ohno
+author: Shuhei Ohnoa
 pubDatetime: 2026-05-11
 modDatetime: 2026-05-11
 title: Hello, World!
